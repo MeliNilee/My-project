@@ -1,0 +1,102 @@
+.header {
+    background-color: #b1a492;
+    color: rgb(58, 78, 143);
+    padding: 25px;
+    text-align: center;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+body {
+    background-color: #ece0d0;
+}
+
+.navigation-list {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.navigation-item {
+    display: inline;
+    padding: 5px;
+    padding-right: 5px;
+    margin: auto;
+}
+
+.shift {
+    text-align: center;
+    margin: 10px;
+    text-decoration-color: burlywood;
+    font-size: 20px;
+}
+
+#sizbutton {
+    padding: 10px;
+    border-radius: 60px;
+    border: none;
+    background-color: rgb(255, 47, 0);
+    color: rgb(173, 217, 255);
+}
+
+#temka {
+    padding: 10px;
+    border-radius: 60px;
+    border: none;
+    background-color: rgb(255, 30, 0);
+    color: rgb(120, 192, 255);
+}
+
+#sizbutton:hover {
+    padding: 10px;
+    border-radius: 60px;
+    border: none;
+    background-color: rgb(184, 184, 255);
+    color: rgb(23, 31, 39);
+}
+
+#temka:hover {
+    padding: 10px;
+    border-radius: 60px;
+    border: none;
+    background-color: rgb(184, 184, 255);
+    color: rgb(23, 31, 39)
+}
+
+.input {
+    background-color: saddlebrown;
+    color: aliceblue;
+    border: none;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 25px;
+    font-family: 'Great Vibes';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+.text{
+    text-align: center;
+    font-size: 20px;
+}
+.pidval{
+    text-align: center;
+
+}
+.logo{
+    height: 24px;
+    width: 12px;
+}
+img{
+    width: 100px;
+    height: 120px;
+}
+
+body.dark-theme {
+  background-color: #1c1c1c;
+  color: #671b1b;
+}
